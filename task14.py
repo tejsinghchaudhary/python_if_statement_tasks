@@ -14,13 +14,15 @@ following conditions:
 marks = int(input("Please enter students mark : "))
 
 
-if marks >= 90:
+if marks < 0 or marks > 100:
+    print("Invalid marks")
+elif marks >= 90:
     print("Grade A")
-elif marks >= 80 and marks <=89:
+elif marks >= 80:
     print("Grade B")
-elif marks >= 70 and marks <=79:
+elif marks >= 70:
     print("Grade C")
-elif marks >= 60 and marks <=69:
+elif marks >= 60:
     print("Grade D")
 else:
     print("Fail")
