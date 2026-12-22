@@ -12,7 +12,7 @@ electric_bill = float(input("Enter electric bill: "))
 if electric_bill < 0:
     print("Electric bill cannot be negative. Please enter a valid amount.")
 
-if electric_bill <= 100:
+elif electric_bill <= 100:
     net_amount = electric_bill * 5
 
     print(f"Your electric bill is {electric_bill}. So, with Rs 5 per unit, your"
