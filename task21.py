@@ -11,8 +11,11 @@ if century_year.isdigit():
 
     century_year = int(century_year)
 
+    if century_year == 0:
+        print("Year cannot be zero. Please enter valid year")
+
     if century_year % 100 == 0:
-        print(f"{century_year} is century_year")
+        print(f"{century_year} is century year")
 
     else:
         print("it is not century year")
