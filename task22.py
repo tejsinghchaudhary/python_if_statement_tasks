@@ -8,7 +8,7 @@ Write a program to give a movie ticket discount:
 
 age = int(input("Enter your age: "))
 
-if age < 12 and age > 60:
+if age < 12 or age > 60:
     print("You are eligible for a discount")
 
 else:
